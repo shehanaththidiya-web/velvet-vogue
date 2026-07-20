@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Velvet Vogue is a premium fashion destination for modern men and women."
+    >
+
+    <title>Velvet Vogue | Modern Luxury Fashion</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         SKIP LINK
+    ====================================================== -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- =====================================================
+         ANNOUNCEMENT BAR
+    ====================================================== -->
+
+    <div class="announcement-bar">
+        <div class="container announcement-container">
+
+            <button
+                type="button"
+                class="announcement-control announcement-prev"
+                aria-label="Previous announcement"
+            >
+                &#8592;
+            </button>
+
+            <div
+                class="announcement-message"
+                aria-live="polite"
+            >
+                <p>
+                    Complimentary delivery on orders over
+                    <strong>LKR 15,000</strong>
+                </p>
+            </div>
+
+            <button
+                type="button"
+                class="announcement-control announcement-next"
+                aria-label="Next announcement"
+            >
+                &#8594;
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header" id="site-header">
+
+        <div class="container header-container">
+
+            <!-- Mobile Menu Button -->
+            <button
+                type="button"
+                class="mobile-menu-button"
+                id="mobile-menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <!-- Logo -->
+            <a
+                href="index.html"
+                class="brand-logo"
+                aria-label="Velvet Vogue home"
+            >
+                <img
+                    src="images/logo/logo.png"
+                    alt="Velvet Vogue"
+                >
+            </a>
+
+
+            <!-- Primary Navigation -->
+            <nav
+                class="primary-navigation"
+                id="primary-navigation"
+                aria-label="Primary navigation"
+            >
+                <ul class="navigation-list">
+
+                    <li>
+                        <a
+                            href="index.html"
+                            class="navigation-link active"
+                            aria-current="page"
+                        >
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="shop.html"
+                            class="navigation-link"
+                        >
+                            Shop
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#categories"
+                            class="navigation-link"
+                        >
+                            Collections
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="story.html"
+                            class="navigation-link"
+                        >
+                            Our Story
+                        </a>
+                    </li>
+                    <li>
+                        <a href="faq.html" class="navigation-link">
+                            FAQ
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a
+                            href="contact.html"
+                            class="navigation-link"
+                        >
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+
+                <button
+                    type="button"
+                    class="header-action-button search-toggle-button"
+                    id="search-toggle-button"
+                    aria-label="Open search"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="M20 20L16.65 16.65"></path>
+                    </svg>
+                </button>
+
+
+                <a
+                    href="login.html"
+                    class="header-action-button"
+                    aria-label="Account"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <circle cx="12" cy="8" r="4"></circle>
+                        <path d="M4 21C4.8 16.8 7.4 14.5 12 14.5C16.6 14.5 19.2 16.8 20 21"></path>
+                    </svg>
+                </a>
+
+
+                <button
+                    type="button"
+                    class="header-action-button wishlist-toggle-button"
+                    id="wishlist-toggle-button"
+                    aria-label="Open wishlist"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <path d="M20.8 4.6C18.9 2.7 15.9 2.7 14 4.6L12 6.6L10 4.6C8.1 2.7 5.1 2.7 3.2 4.6C1.3 6.5 1.3 9.5 3.2 11.4L12 20.2L20.8 11.4C22.7 9.5 22.7 6.5 20.8 4.6Z"></path>
+                    </svg>
+
+                    <span
+                        class="action-count wishlist-count"
+                        id="wishlist-count"
+                    >
+                        0
+                    </span>
+                </button>
+
+
+                <a
+                    href="cart.html"
+                    class="header-action-button cart-toggle-button"
+                    id="cart-toggle-button"
+                    aria-label="Open shopping bag"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <path d="M3 4H5L7.2 15H18.5L21 7H6"></path>
+                        <circle cx="9" cy="20" r="1.5"></circle>
+                        <circle cx="18" cy="20" r="1.5"></circle>
+                    </svg>
+
+                    <span
+                        class="action-count cart-count"
+                        id="cart-count"
+                    >
+                        0
+                    </span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Search Panel -->
+        <div
+            class="search-panel"
+            id="search-panel"
+            aria-hidden="true"
+        >
+            <div class="container search-panel-container">
+
+                <form
+                    class="search-form"
+                    id="site-search-form"
+                    role="search"
+                >
+                    <label
+                        for="site-search-input"
+                        class="visually-hidden"
+                    >
+                        Search Velvet Vogue
+                    </label>
+
+                    <input
+                        type="search"
+                        id="site-search-input"
+                        class="search-input"
+                        placeholder="Search products, collections and styles..."
+                        autocomplete="off"
+                    >
+
+                    <button
+                        type="submit"
+                        class="search-submit-button"
+                    >
+                        Search
+                    </button>
+
+                    <button
+                        type="button"
+                        class="search-close-button"
+                        id="search-close-button"
+                        aria-label="Close search"
+                    >
+                        &#10005;
+                    </button>
+                </form>
+
+                <div
+                    class="search-results"
+                    id="search-results"
+                ></div>
+
+            </div>
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main id="main-content">
+
+
+        <!-- =================================================
+             HERO SECTION
+        ================================================== -->
+
+        <section class="hero-section">
+
+            <div class="hero-image-wrapper">
+
+                <img
+                    src="images/hero/hero-fashion-campaign.jpg"
+                    alt="Velvet Vogue luxury fashion campaign"
+                    class="hero-image"
+                >
+
+                <div class="hero-overlay"></div>
+
+            </div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <p class="hero-eyebrow">
+                        The New Collection
+                    </p>
+
+                    <h1 class="hero-title">
+                        Style that speaks
+                        <span>before you do.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Discover refined silhouettes, expressive details and
+                        timeless essentials created for modern living.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a
+                            href="shop.html"
+                            class="button button-primary"
+                        >
+                            Shop the collection
+                        </a>
+
+                        <a
+                            href="#new-arrivals"
+                            class="button button-secondary"
+                        >
+                            Explore new arrivals
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a
+                href="#categories"
+                class="hero-scroll-link"
+                aria-label="Scroll to featured categories"
+            >
+                <span>Discover</span>
+                <span class="hero-scroll-line"></span>
+            </a>
+
+        </section>
+
+
+        <!-- =================================================
+             CATEGORY SECTION
+        ================================================== -->
+
+        <section
+            class="section category-section"
+            id="categories"
+        >
+
+            <div class="container">
+
+                <div class="section-heading section-heading-center">
+
+                    <p class="section-eyebrow">
+                        Find your style
+                    </p>
+
+                    <h2 class="section-title">
+                        Shop by category
+                    </h2>
+
+                    <p class="section-description">
+                        Explore curated edits created for every expression
+                        of contemporary style.
+                    </p>
+
+                </div>
+
+
+                <div class="category-grid">
+
+                    <!-- Men -->
+                    <a
+                        href="shop.html?gender=Men"
+                        class="category-card"
+                    >
+                        <div class="category-icon-wrapper">
+                            <img
+                                src="images/categories/men.png"
+                                alt=""
+                                class="category-icon"
+                            >
+                        </div>
+
+                        <div class="category-content">
+                            <h3>Men</h3>
+                            <span>
+                                Explore collection &#8594;
+                            </span>
+                        </div>
+                    </a>
+
+
+                    <!-- Women -->
+                    <a
+                        href="shop.html?gender=Women"
+                        class="category-card"
+                    >
+                        <div class="category-icon-wrapper">
+                            <img
+                                src="images/categories/women.png"
+                                alt=""
+                                class="category-icon"
+                            >
+                        </div>
+
+                        <div class="category-content">
+                            <h3>Women</h3>
+                            <span>
+                                Explore collection &#8594;
+                            </span>
+                        </div>
+                    </a>
+
+
+                    <!-- Accessories -->
+                    <a
+                        href="shop.html?category=Accessories"
+                        class="category-card"
+                    >
+                        <div class="category-icon-wrapper">
+                            <img
+                                src="images/categories/accessories.png"
+                                alt=""
+                                class="category-icon"
+                            >
+                        </div>
+
+                        <div class="category-content">
+                            <h3>Accessories</h3>
+                            <span>
+                                Explore collection &#8594;
+                            </span>
+                        </div>
+                    </a>
+
+
+                    <!-- New Arrivals -->
+                    <a
+                        href="shop.html?filter=new-arrivals"
+                        class="category-card"
+                    >
+                        <div class="category-icon-wrapper">
+                            <img
+                                src="images/categories/new-arrivals.png"
+                                alt=""
+                                class="category-icon"
+                            >
+                        </div>
+
+                        <div class="category-content">
+                            <h3>New Arrivals</h3>
+                            <span>
+                                Explore collection &#8594;
+                            </span>
+                        </div>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             NEW ARRIVALS
+        ================================================== -->
+
+        <section
+            class="section products-section"
+            id="new-arrivals"
+        >
+
+            <div class="container">
+
+                <div class="section-heading-row">
+
+                    <div class="section-heading">
+
+                        <p class="section-eyebrow">
+                            Just arrived
+                        </p>
+
+                        <h2 class="section-title">
+                            New arrivals
+                        </h2>
+
+                        <p class="section-description">
+                            Fresh silhouettes and elevated essentials for
+                            your next chapter.
+                        </p>
+
+                    </div>
+
+                    <a
+                        href="shop.html?filter=new-arrivals"
+                        class="text-link"
+                    >
+                        View all products
+                        <span aria-hidden="true">&#8594;</span>
+                    </a>
+
+                </div>
+
+
+                <!-- Products will be inserted using JavaScript -->
+                <div
+                    class="product-grid"
+                    id="new-arrivals-grid"
+                    aria-live="polite"
+                >
+
+                    <p class="products-loading-message">
+                        Loading new arrivals...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             SIGNATURE COLLECTION
+        ================================================== -->
+
+        <section class="signature-section">
+
+            <div class="signature-image-wrapper">
+
+                <img
+                    src="images/banners/signature-collection.jpg"
+                    alt="Velvet Vogue signature fashion collection"
+                    class="signature-image"
+                >
+
+                <div class="signature-overlay"></div>
+
+            </div>
+
+            <div class="container signature-container">
+
+                <div class="signature-content">
+
+                    <p class="section-eyebrow">
+                        The Signature Edit
+                    </p>
+
+                    <h2 class="signature-title">
+                        Designed for confidence.
+                        Crafted for everyday luxury.
+                    </h2>
+
+                    <p class="signature-description">
+                        Discover sophisticated pieces shaped by refined
+                        tailoring, modern simplicity and lasting quality.
+                    </p>
+
+                    <a
+                        href="shop.html?collection=Signature%20Collection"
+                        class="button button-light"
+                    >
+                        Explore the signature edit
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             BEST SELLERS
+        ================================================== -->
+
+        <section
+            class="section products-section best-sellers-section"
+            id="best-sellers"
+        >
+
+            <div class="container">
+
+                <div class="section-heading-row">
+
+                    <div class="section-heading">
+
+                        <p class="section-eyebrow">
+                            Customer favourites
+                        </p>
+
+                        <h2 class="section-title">
+                            Best sellers
+                        </h2>
+
+                        <p class="section-description">
+                            The most-loved Velvet Vogue pieces, selected by
+                            our community.
+                        </p>
+
+                    </div>
+
+                    <div class="product-slider-controls">
+
+                        <button
+                            type="button"
+                            class="slider-control"
+                            id="best-sellers-prev"
+                            aria-label="View previous best sellers"
+                        >
+                            &#8592;
+                        </button>
+
+                        <button
+                            type="button"
+                            class="slider-control"
+                            id="best-sellers-next"
+                            aria-label="View next best sellers"
+                        >
+                            &#8594;
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Products will be inserted using JavaScript -->
+                <div
+                    class="product-slider"
+                    id="best-sellers-slider"
+                    aria-live="polite"
+                >
+
+                    <p class="products-loading-message">
+                        Loading best sellers...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             SALE BANNER
+        ================================================== -->
+
+        <section class="sale-section">
+
+            <div class="container">
+
+                <div class="sale-card">
+
+                    <div class="sale-image-wrapper">
+
+                        <img
+                            src="images/banners/sale-banner.jpg"
+                            alt="Velvet Vogue mid-season fashion campaign"
+                            class="sale-image"
+                        >
+
+                        <div class="sale-overlay"></div>
+
+                    </div>
+
+                    <div class="sale-content">
+
+                        <p class="sale-eyebrow">
+                            Limited-time event
+                        </p>
+
+                        <h2 class="sale-title">
+                            Mid-season sale
+                        </h2>
+
+                        <p class="sale-discount">
+                            Up to <strong>40% off</strong>
+                        </p>
+
+                        <p class="sale-description">
+                            Refresh your wardrobe with selected styles at
+                            exclusive prices.
+                        </p>
+
+                        <a
+                            href="shop.html?filter=sale"
+                            class="button button-light"
+                        >
+                            Shop the sale
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             BRAND STORY
+        ================================================== -->
+
+        <section
+            class="section about-section"
+            id="about"
+        >
+
+            <div class="container about-container">
+
+                <div class="about-number">
+                    <span>01</span>
+                </div>
+
+                <div class="about-content">
+
+                    <p class="section-eyebrow">
+                        Our philosophy
+                    </p>
+
+                    <h2 class="about-title">
+                        Fashion made to move with your life.
+                    </h2>
+
+                </div>
+
+                <div class="about-description">
+
+                    <p>
+                        Velvet Vogue brings together timeless design,
+                        contemporary confidence and carefully considered
+                        details.
+                    </p>
+
+                    <p>
+                        Each collection is created to help you build a
+                        wardrobe that feels refined, expressive and
+                        effortlessly wearable.
+                    </p>
+
+                    <a
+                        href="story.html"
+                        class="text-link"
+                    >
+                        Discover our story
+                        <span aria-hidden="true">&#8594;</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             BRAND BENEFITS
+        ================================================== -->
+
+        <section class="benefits-section">
+
+            <div class="container">
+
+                <div class="benefits-grid">
+
+                    <!-- Quality -->
+                    <article class="benefit-item">
+
+                        <div class="benefit-icon">
+                            <svg
+                                viewBox="0 0 24 24"
+                                aria-hidden="true"
+                            >
+                                <path d="M12 3L14.6 8.3L20.5 9.2L16.2 13.3L17.2 19.2L12 16.4L6.8 19.2L7.8 13.3L3.5 9.2L9.4 8.3L12 3Z"></path>
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h3>Premium quality</h3>
+
+                            <p>
+                                Carefully selected materials and refined
+                                finishing.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Delivery -->
+                    <article class="benefit-item">
+
+                        <div class="benefit-icon">
+                            <svg
+                                viewBox="0 0 24 24"
+                                aria-hidden="true"
+                            >
+                                <path d="M3 6H15V17H3V6Z"></path>
+                                <path d="M15 10H19L22 13V17H15V10Z"></path>
+                                <circle cx="7" cy="19" r="2"></circle>
+                                <circle cx="18" cy="19" r="2"></circle>
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h3>Islandwide delivery</h3>
+
+                            <p>
+                                Reliable delivery across Sri Lanka.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Returns -->
+                    <article class="benefit-item">
+
+                        <div class="benefit-icon">
+                            <svg
+                                viewBox="0 0 24 24"
+                                aria-hidden="true"
+                            >
+                                <path d="M4 7V3L1 6L4 9V7C8 3 14.5 3.5 18 7.5"></path>
+                                <path d="M20 17V21L23 18L20 15V17C16 21 9.5 20.5 6 16.5"></path>
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h3>Easy returns</h3>
+
+                            <p>
+                                A straightforward return process for your
+                                peace of mind.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Payment -->
+                    <article class="benefit-item">
+
+                        <div class="benefit-icon">
+                            <svg
+                                viewBox="0 0 24 24"
+                                aria-hidden="true"
+                            >
+                                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                                <path d="M3 10H21"></path>
+                                <path d="M7 15H11"></path>
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h3>Secure payments</h3>
+
+                            <p>
+                                Safe and protected checkout experience.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CUSTOMER REVIEWS
+        ================================================== -->
+
+        <section
+            class="section reviews-section"
+            id="reviews"
+        >
+
+            <div class="container">
+
+                <div class="section-heading section-heading-center">
+
+                    <p class="section-eyebrow">
+                        The Velvet community
+                    </p>
+
+                    <h2 class="section-title">
+                        Loved by our customers
+                    </h2>
+
+                    <p class="section-description">
+                        Real experiences from customers who make Velvet
+                        Vogue part of their everyday style.
+                    </p>
+
+                </div>
+
+
+                <div class="reviews-grid">
+
+                    <!-- Review 01 -->
+                    <article class="review-card">
+
+                        <div class="review-rating" aria-label="5 out of 5 stars">
+                            <span aria-hidden="true">
+                                &#9733;&#9733;&#9733;&#9733;&#9733;
+                            </span>
+                        </div>
+
+                        <blockquote>
+                            “The quality exceeded my expectations. The fit was
+                            elegant, comfortable and exactly as shown.”
+                        </blockquote>
+
+                        <div class="review-customer">
+
+                            <img
+                                src="images/reviews/review-01.jpg"
+                                alt="Portrait of Maya Perera"
+                            >
+
+                            <div>
+                                <h3>Maya Perera</h3>
+                                <p>Verified customer</p>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Review 02 -->
+                    <article class="review-card">
+
+                        <div class="review-rating" aria-label="5 out of 5 stars">
+                            <span aria-hidden="true">
+                                &#9733;&#9733;&#9733;&#9733;&#9733;
+                            </span>
+                        </div>
+
+                        <blockquote>
+                            “Everything from the packaging to the fabric felt
+                            premium. Delivery was fast and effortless.”
+                        </blockquote>
+
+                        <div class="review-customer">
+
+                            <img
+                                src="images/reviews/review-02.jpg"
+                                alt="Portrait of Adrian Silva"
+                            >
+
+                            <div>
+                                <h3>Adrian Silva</h3>
+                                <p>Verified customer</p>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Review 03 -->
+                    <article class="review-card">
+
+                        <div class="review-rating" aria-label="5 out of 5 stars">
+                            <span aria-hidden="true">
+                                &#9733;&#9733;&#9733;&#9733;&#9733;
+                            </span>
+                        </div>
+
+                        <blockquote>
+                            “Beautifully designed pieces that are easy to wear.
+                            Velvet Vogue has become one of my favourites.”
+                        </blockquote>
+
+                        <div class="review-customer">
+
+                            <img
+                                src="images/reviews/review-03.jpg"
+                                alt="Portrait of Amara Fernando"
+                            >
+
+                            <div>
+                                <h3>Amara Fernando</h3>
+                                <p>Verified customer</p>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Review 04 -->
+                    <article class="review-card">
+
+                        <div class="review-rating" aria-label="5 out of 5 stars">
+                            <span aria-hidden="true">
+                                &#9733;&#9733;&#9733;&#9733;&#9733;
+                            </span>
+                        </div>
+
+                        <blockquote>
+                            “Clean design, great fit and excellent service.
+                            The entire shopping experience felt polished.”
+                        </blockquote>
+
+                        <div class="review-customer">
+
+                            <img
+                                src="images/reviews/review-04.jpg"
+                                alt="Portrait of Dilan Jayawardena"
+                            >
+
+                            <div>
+                                <h3>Dilan Jayawardena</h3>
+                                <p>Verified customer</p>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="review-navigation">
+
+                    <button
+                        type="button"
+                        class="slider-control"
+                        id="reviews-prev"
+                        aria-label="Previous customer review"
+                    >
+                        &#8592;
+                    </button>
+
+                    <div
+                        class="review-dots"
+                        id="review-dots"
+                        aria-label="Customer review navigation"
+                    ></div>
+
+                    <button
+                        type="button"
+                        class="slider-control"
+                        id="reviews-next"
+                        aria-label="Next customer review"
+                    >
+                        &#8594;
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             NEWSLETTER
+        ================================================== -->
+
+        <section class="newsletter-section">
+
+            <div class="container newsletter-container">
+
+                <div class="newsletter-content">
+
+                    <p class="section-eyebrow">
+                        The Velvet Edit
+                    </p>
+
+                    <h2>
+                        Style inspiration,
+                        delivered beautifully.
+                    </h2>
+
+                    <p>
+                        Join our community for new arrivals, exclusive
+                        offers and curated fashion stories.
+                    </p>
+
+                </div>
+
+
+                <form
+                    class="newsletter-form"
+                    id="newsletter-form"
+                >
+
+                    <label
+                        for="newsletter-email"
+                        class="visually-hidden"
+                    >
+                        Email address
+                    </label>
+
+                    <div class="newsletter-input-group">
+
+                        <input
+                            type="email"
+                            id="newsletter-email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <button
+                            type="submit"
+                            class="button button-primary"
+                        >
+                            Subscribe
+                        </button>
+
+                    </div>
+
+                    <label class="newsletter-consent">
+
+                        <input
+                            type="checkbox"
+                            name="consent"
+                            required
+                        >
+
+                        <span>
+                            I agree to receive Velvet Vogue news and
+                            promotional updates.
+                        </span>
+
+                    </label>
+
+                    <p
+                        class="newsletter-message"
+                        id="newsletter-message"
+                        aria-live="polite"
+                    ></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-main">
+
+                <!-- Brand -->
+                <div class="footer-brand">
+
+                    <a
+                        href="index.html"
+                        class="footer-logo"
+                        aria-label="Velvet Vogue home"
+                    >
+                        <img
+                            src="images/logo/logo-dark.png"
+                            alt="Velvet Vogue"
+                        >
+                    </a>
+
+                    <p>
+                        Contemporary fashion designed with confidence,
+                        refined simplicity and everyday elegance.
+                    </p>
+
+                    <div class="social-links">
+
+                        <a
+                            href="#"
+                            aria-label="Velvet Vogue on Instagram"
+                        >
+                            Instagram
+                        </a>
+
+                        <a
+                            href="#"
+                            aria-label="Velvet Vogue on Facebook"
+                        >
+                            Facebook
+                        </a>
+
+                        <a
+                            href="#"
+                            aria-label="Velvet Vogue on Pinterest"
+                        >
+                            Pinterest
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Shop -->
+                <div class="footer-column">
+
+                    <h2>Shop</h2>
+
+                    <ul>
+                        <li>
+                            <a href="shop.html?gender=Women">
+                                Women
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html?gender=Men">
+                                Men
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html?category=Accessories">
+                                Accessories
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html?filter=new-arrivals">
+                                New arrivals
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html?filter=sale">
+                                Sale
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Help -->
+                <div class="footer-column">
+
+                    <h2>Customer care</h2>
+
+                    <ul>
+                        <li>
+                            <a href="contact.html">
+                                Contact us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Delivery information
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Returns and exchanges
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Size guide
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Frequently asked questions
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Information -->
+                <div class="footer-column">
+
+                    <h2>Information</h2>
+
+                    <ul>
+                        <li>
+                            <a href="story.html">
+                                Our story
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Privacy policy
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Terms and conditions
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Cookie policy
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span id="current-year">2026</span>
+                    Velvet Vogue. All rights reserved.
+                </p>
+
+                <p>
+                    Designed for modern living.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         CART DRAWER
+    ====================================================== -->
+
+    <div
+        class="drawer-overlay"
+        id="drawer-overlay"
+        hidden
+    ></div>
+
+    <aside
+        class="side-drawer cart-drawer"
+        id="cart-drawer"
+        aria-labelledby="cart-drawer-title"
+        aria-hidden="true"
+    >
+
+        <div class="drawer-header">
+
+            <div>
+                <p class="drawer-eyebrow">Your selection</p>
+
+                <h2 id="cart-drawer-title">
+                    Shopping bag
+                </h2>
+            </div>
+
+            <button
+                type="button"
+                class="drawer-close-button"
+                id="cart-drawer-close"
+                aria-label="Close shopping cart"
+            >
+                &#10005;
+            </button>
+
+        </div>
+
+
+        <div
+            class="drawer-content"
+            id="cart-drawer-content"
+        >
+
+            <div class="drawer-empty-state">
+
+                <img
+                    src="images/illustrations/empty-cart.png"
+                    alt=""
+                >
+
+                <h3>Your bag is empty</h3>
+
+                <p>
+                    Discover something special and add it to your bag.
+                </p>
+
+                <a
+                    href="shop.html"
+                    class="button button-primary"
+                >
+                    Start shopping
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="drawer-footer"
+            id="cart-drawer-footer"
+            hidden
+        >
+
+            <div class="drawer-total">
+
+                <span>Subtotal</span>
+
+                <strong id="cart-subtotal">
+                    LKR 0
+                </strong>
+
+            </div>
+
+            <p>
+                Delivery and discounts are calculated at checkout.
+            </p>
+
+            <a
+                href="cart.html"
+                class="button button-primary drawer-view-cart-button"
+            >
+                View shopping bag
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         WISHLIST DRAWER
+    ====================================================== -->
+
+    <aside
+        class="side-drawer wishlist-drawer"
+        id="wishlist-drawer"
+        aria-labelledby="wishlist-drawer-title"
+        aria-hidden="true"
+    >
+
+        <div class="drawer-header">
+
+            <div>
+                <p class="drawer-eyebrow">Saved pieces</p>
+
+                <h2 id="wishlist-drawer-title">
+                    Wishlist
+                </h2>
+            </div>
+
+            <button
+                type="button"
+                class="drawer-close-button"
+                id="wishlist-drawer-close"
+                aria-label="Close wishlist"
+            >
+                &#10005;
+            </button>
+
+        </div>
+
+
+        <div
+            class="drawer-content"
+            id="wishlist-drawer-content"
+        >
+
+            <div class="drawer-empty-state">
+
+                <div class="empty-heart-icon" aria-hidden="true">
+                    &#9825;
+                </div>
+
+                <h3>Your wishlist is empty</h3>
+
+                <p>
+                    Save your favourite pieces and return to them anytime.
+                </p>
+
+                <a
+                    href="shop.html"
+                    class="button button-primary"
+                >
+                    Explore products
+                </a>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         QUICK VIEW MODAL
+    ====================================================== -->
+
+    <div
+        class="modal"
+        id="quick-view-modal"
+        aria-hidden="true"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="quick-view-title"
+        hidden
+    >
+
+        <div
+            class="modal-overlay"
+            data-close-modal
+        ></div>
+
+        <div class="quick-view-dialog">
+
+            <button
+                type="button"
+                class="modal-close-button"
+                id="quick-view-close"
+                aria-label="Close quick view"
+            >
+                &#10005;
+            </button>
+
+            <div
+                class="quick-view-content"
+                id="quick-view-content"
+            ></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         BACK TO TOP
+    ====================================================== -->
+
+    <button
+        type="button"
+        class="back-to-top-button"
+        id="back-to-top-button"
+        aria-label="Back to top"
+    >
+        &#8593;
+    </button>
+
+
+    <!-- =====================================================
+         JAVASCRIPT FILES
+    ====================================================== -->
+
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+
+<script src="js/auth.js"></script><script src="js/page-transition.js"></script></body>
+</html>

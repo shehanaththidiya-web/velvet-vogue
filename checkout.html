@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete your Velvet Vogue order securely.">
+    <title>Checkout | Velvet Vogue</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="checkout-page-body">
+    <div class="announcement-bar">
+        <div class="container announcement-container">
+            <div class="announcement-message"><p>Secure checkout • Islandwide delivery</p></div>
+        </div>
+    </div>
+
+    <header class="checkout-pro-header" id="site-header">
+        <div class="container checkout-pro-header-inner">
+            <a href="cart.html" class="checkout-pro-back" id="checkout-back-link" aria-label="Return to shopping bag">
+                <span aria-hidden="true">←</span>
+                <span id="checkout-back-label">Shopping bag</span>
+            </a>
+            <a href="index.html" class="checkout-pro-brand" aria-label="Velvet Vogue home">
+                <img src="images/logo/logo.png" alt="Velvet Vogue">
+            </a>
+            <div class="checkout-pro-help"><a href="faq.html">Need help? FAQ</a></div>
+            <div class="checkout-pro-secure">
+                <span class="checkout-pro-shield" aria-hidden="true">✓</span>
+                <span><strong>Secure checkout</strong><small>Protected order</small></span>
+            </div>
+        </div>
+        <div class="container checkout-pro-steps" aria-label="Checkout progress">
+            <div class="checkout-step is-done"><span>1</span><strong id="checkout-step-one-label">Bag</strong></div>
+            <i></i>
+            <div class="checkout-step is-current"><span>2</span><strong>Delivery & payment</strong></div>
+            <i></i>
+            <div class="checkout-step"><span>3</span><strong>Confirmation</strong></div>
+        </div>
+    </header>
+
+    <main class="checkout-page-main">
+        <div class="container">
+            <div class="checkout-heading">
+                <p class="section-eyebrow">Secure checkout</p>
+                <h1>Complete your order</h1>
+                <p id="checkout-intro">Enter your delivery details and select a payment method.</p>
+            </div>
+
+            <div class="checkout-layout" id="checkout-layout">
+                <form class="checkout-form-column" id="checkout-form" novalidate>
+                    <section class="checkout-section">
+                        <h2>Contact information</h2>
+                        <div class="checkout-fields">
+                            <div class="checkout-field">
+                                <label for="first-name">First name</label>
+                                <input id="first-name" name="firstName" type="text" autocomplete="given-name" required>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="last-name">Last name</label>
+                                <input id="last-name" name="lastName" type="text" autocomplete="family-name" required>
+                            </div>
+                            <div class="checkout-field checkout-field-full">
+                                <label for="email">Email address</label>
+                                <input id="email" name="email" type="email" autocomplete="email" required>
+                            </div>
+                            <div class="checkout-field checkout-field-full">
+                                <label for="phone">Phone number</label>
+                                <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="checkout-section">
+                        <h2>Delivery address</h2>
+                        <div class="checkout-fields">
+                            <div class="checkout-field checkout-field-full">
+                                <label for="address">Address</label>
+                                <input id="address" name="address" type="text" autocomplete="street-address" required>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="city">City</label>
+                                <input id="city" name="city" type="text" autocomplete="address-level2" required>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="district">District</label>
+                                <input id="district" name="district" type="text" list="district-list" placeholder="Search or type your district" autocomplete="address-level1" required>
+                                <datalist id="district-list">
+                                    <option value="Ampara"><option value="Anuradhapura"><option value="Badulla">
+                                    <option value="Batticaloa"><option value="Colombo"><option value="Galle">
+                                    <option value="Gampaha"><option value="Hambantota"><option value="Jaffna">
+                                    <option value="Kalutara"><option value="Kandy"><option value="Kegalle">
+                                    <option value="Kilinochchi"><option value="Kurunegala"><option value="Mannar">
+                                    <option value="Matale"><option value="Matara"><option value="Monaragala">
+                                    <option value="Mullaitivu"><option value="Nuwara Eliya"><option value="Polonnaruwa">
+                                    <option value="Puttalam"><option value="Ratnapura"><option value="Trincomalee">
+                                    <option value="Vavuniya">
+                                </datalist>
+                                <small class="checkout-field-help">Start typing to search all 25 Sri Lankan districts.</small>
+                            </div>
+                            <div class="checkout-field checkout-field-full">
+                                <label for="notes">Order notes (optional)</label>
+                                <textarea id="notes" name="notes" placeholder="Delivery instructions or other notes"></textarea>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="checkout-section">
+                        <h2>Payment method</h2>
+                        <div class="payment-options">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="card" checked>
+                                <span><strong>Card payment</strong><span>Pay securely using your debit or credit card.</span></span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="cod">
+                                <span><strong>Cash on delivery</strong><span>Pay in cash when your order arrives.</span></span>
+                            </label>
+                        </div>
+
+                        <div class="card-payment-fields" id="card-payment-fields">
+                            <div class="checkout-fields">
+                                <div class="checkout-field checkout-field-full">
+                                    <label for="card-number">Card number</label>
+                                    <input id="card-number" name="cardNumber" type="text" inputmode="numeric" maxlength="19" placeholder="1234 5678 9012 3456">
+                                </div>
+                                <div class="checkout-field">
+                                    <label for="card-expiry">Expiry</label>
+                                    <input id="card-expiry" name="cardExpiry" type="text" inputmode="numeric" maxlength="5" placeholder="MM/YY">
+                                </div>
+                                <div class="checkout-field">
+                                    <label for="card-cvv">CVV</label>
+                                    <input id="card-cvv" name="cardCvv" type="password" inputmode="numeric" maxlength="4" placeholder="123">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </form>
+
+                <aside class="checkout-summary" aria-labelledby="order-summary-title">
+                    <span class="checkout-mode-badge" id="checkout-mode-badge">Order summary</span>
+                    <h2 id="order-summary-title">Your order</h2>
+                    <div class="checkout-items" id="checkout-items"></div>
+                    <div class="checkout-totals" id="checkout-totals"></div>
+                    <button type="button" class="button button-primary checkout-place-order" id="place-order-button">Place order</button>
+                    <p class="checkout-message" id="checkout-message" aria-live="polite"></p>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>&copy; <span id="current-year">2026</span> Velvet Vogue. All rights reserved.</p>
+            <p>Secure payments and reliable delivery.</p>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/auth.js"></script><script src="js/checkout.js"></script>
+<script src="js/page-transition.js"></script></body>
+</html>

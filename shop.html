@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Velvet Vogue is a premium fashion destination for modern men and women."
+    >
+
+    <title>Velvet Vogue | Modern Luxury Fashion</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         SKIP LINK
+    ====================================================== -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- =====================================================
+         ANNOUNCEMENT BAR
+    ====================================================== -->
+
+    <div class="announcement-bar">
+        <div class="container announcement-container">
+
+            <button
+                type="button"
+                class="announcement-control announcement-prev"
+                aria-label="Previous announcement"
+            >
+                &#8592;
+            </button>
+
+            <div
+                class="announcement-message"
+                aria-live="polite"
+            >
+                <p>
+                    Complimentary delivery on orders over
+                    <strong>LKR 15,000</strong>
+                </p>
+            </div>
+
+            <button
+                type="button"
+                class="announcement-control announcement-next"
+                aria-label="Next announcement"
+            >
+                &#8594;
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header" id="site-header">
+
+        <div class="container header-container">
+
+            <!-- Mobile Menu Button -->
+            <button
+                type="button"
+                class="mobile-menu-button"
+                id="mobile-menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <!-- Logo -->
+            <a
+                href="index.html"
+                class="brand-logo"
+                aria-label="Velvet Vogue home"
+            >
+                <img
+                    src="images/logo/logo.png"
+                    alt="Velvet Vogue"
+                >
+            </a>
+
+
+            <!-- Primary Navigation -->
+            <nav
+                class="primary-navigation"
+                id="primary-navigation"
+                aria-label="Primary navigation"
+            >
+                <ul class="navigation-list">
+
+                    <li>
+                        <a
+                            href="index.html"
+                            class="navigation-link"
+                        >
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="shop.html"
+                            class="navigation-link active"
+                            aria-current="page"
+                        >
+                            Shop
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="index.html#categories"
+                            class="navigation-link"
+                        >
+                            Collections
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="story.html"
+                            class="navigation-link"
+                        >
+                            Our Story
+                        </a>
+                    </li>
+                    <li>
+                        <a href="faq.html" class="navigation-link">
+                            FAQ
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a
+                            href="contact.html"
+                            class="navigation-link"
+                        >
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+
+                <button
+                    type="button"
+                    class="header-action-button search-toggle-button"
+                    id="search-toggle-button"
+                    aria-label="Open search"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="M20 20L16.65 16.65"></path>
+                    </svg>
+                </button>
+
+
+                <a
+                    href="login.html"
+                    class="header-action-button"
+                    aria-label="Account"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <circle cx="12" cy="8" r="4"></circle>
+                        <path d="M4 21C4.8 16.8 7.4 14.5 12 14.5C16.6 14.5 19.2 16.8 20 21"></path>
+                    </svg>
+                </a>
+
+
+                <button
+                    type="button"
+                    class="header-action-button wishlist-toggle-button"
+                    id="wishlist-toggle-button"
+                    aria-label="Open wishlist"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <path d="M20.8 4.6C18.9 2.7 15.9 2.7 14 4.6L12 6.6L10 4.6C8.1 2.7 5.1 2.7 3.2 4.6C1.3 6.5 1.3 9.5 3.2 11.4L12 20.2L20.8 11.4C22.7 9.5 22.7 6.5 20.8 4.6Z"></path>
+                    </svg>
+
+                    <span
+                        class="action-count wishlist-count"
+                        id="wishlist-count"
+                    >
+                        0
+                    </span>
+                </button>
+
+
+                <a
+                    href="cart.html"
+                    class="header-action-button cart-toggle-button"
+                    id="cart-toggle-button"
+                    aria-label="Open shopping bag"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <path d="M3 4H5L7.2 15H18.5L21 7H6"></path>
+                        <circle cx="9" cy="20" r="1.5"></circle>
+                        <circle cx="18" cy="20" r="1.5"></circle>
+                    </svg>
+
+                    <span
+                        class="action-count cart-count"
+                        id="cart-count"
+                    >
+                        0
+                    </span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Search Panel -->
+        <div
+            class="search-panel"
+            id="search-panel"
+            aria-hidden="true"
+        >
+            <div class="container search-panel-container">
+
+                <form
+                    class="search-form"
+                    id="site-search-form"
+                    role="search"
+                >
+                    <label
+                        for="site-search-input"
+                        class="visually-hidden"
+                    >
+                        Search Velvet Vogue
+                    </label>
+
+                    <input
+                        type="search"
+                        id="site-search-input"
+                        class="search-input"
+                        placeholder="Search products, collections and styles..."
+                        autocomplete="off"
+                    >
+
+                    <button
+                        type="submit"
+                        class="search-submit-button"
+                    >
+                        Search
+                    </button>
+
+                    <button
+                        type="button"
+                        class="search-close-button"
+                        id="search-close-button"
+                        aria-label="Close search"
+                    >
+                        &#10005;
+                    </button>
+                </form>
+
+                <div
+                    class="search-results"
+                    id="search-results"
+                ></div>
+
+            </div>
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main id="main-content">
+
+        <section class="shop-intro-section">
+            <div class="container shop-intro-container">
+                <div class="shop-intro-content">
+                    <p class="section-eyebrow">Curated for you</p>
+                    <h1 class="shop-page-title">Shop the collection</h1>
+                    <p class="shop-page-description">
+                        Discover modern essentials, elevated silhouettes and thoughtfully selected accessories.
+                    </p>
+                </div>
+
+                <div class="shop-intro-meta">
+                    <nav class="breadcrumb" aria-label="Breadcrumb">
+                        <a href="index.html">Home</a>
+                        <span aria-hidden="true">/</span>
+                        <span aria-current="page">Shop</span>
+                    </nav>
+                    <p><strong id="shop-total-count">0</strong> pieces available</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="shop-section section">
+            <div class="container">
+                <div class="shop-toolbar">
+                    <div class="shop-toolbar-left">
+                        <button
+                            type="button"
+                            class="button button-secondary filter-toggle-button"
+                            id="filter-toggle-button"
+                            aria-controls="shop-filter-panel"
+                            aria-expanded="false"
+                        >
+                            Filters
+                        </button>
+
+                        <p class="shop-result-summary" id="shop-result-summary" aria-live="polite">
+                            Showing 0 products
+                        </p>
+                    </div>
+
+                    <div class="shop-sort-control">
+                        <label for="shop-sort">Sort by</label>
+                        <select id="shop-sort" name="sort">
+                            <option value="featured">Featured</option>
+                            <option value="newest">Newest</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="rating">Best Rated</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="active-filter-chips" id="active-filter-chips" aria-live="polite"></div>
+
+                <div class="shop-layout">
+                    <aside class="shop-filter-panel" id="shop-filter-panel" aria-label="Product filters">
+                        <div class="filter-panel-header">
+                            <div>
+                                <p class="drawer-eyebrow">Refine selection</p>
+                                <h2>Filters</h2>
+                            </div>
+                            <button
+                                type="button"
+                                class="filter-panel-close"
+                                id="filter-panel-close"
+                                aria-label="Close filters"
+                            >&#10005;</button>
+                        </div>
+
+                        <div class="filter-group">
+                            <h3>Category</h3>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="all" checked>
+                                <span>All products</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="Women">
+                                <span>Women</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="Men">
+                                <span>Men</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="Accessories">
+                                <span>Accessories</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h3>Collection</h3>
+                            <label class="filter-option">
+                                <input type="checkbox" name="collection" value="new-arrivals">
+                                <span>New arrivals</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="collection" value="best-sellers">
+                                <span>Best sellers</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="collection" value="signature">
+                                <span>Signature collection</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="collection" value="sale">
+                                <span>Sale</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h3>Price</h3>
+                            <label class="filter-option">
+                                <input type="radio" name="price" value="all" checked>
+                                <span>All prices</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="price" value="under-10000">
+                                <span>Under LKR 10,000</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="price" value="10000-15000">
+                                <span>LKR 10,000–15,000</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="price" value="15000-20000">
+                                <span>LKR 15,000–20,000</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="price" value="over-20000">
+                                <span>Over LKR 20,000</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h3>Rating</h3>
+                            <label class="filter-option">
+                                <input type="radio" name="rating" value="all" checked>
+                                <span>All ratings</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="rating" value="4">
+                                <span>4 stars and above</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="rating" value="3">
+                                <span>3 stars and above</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-actions">
+                            <button type="button" class="button button-primary" id="apply-filters-button">
+                                Apply filters
+                            </button>
+                            <button type="button" class="button button-secondary" id="clear-filters-button">
+                                Clear all
+                            </button>
+                        </div>
+                    </aside>
+
+                    <div class="shop-products-column">
+                        <div class="product-grid shop-product-grid" id="shop-product-grid" aria-live="polite">
+                            <p class="products-loading-message">Loading products...</p>
+                        </div>
+
+                        <div class="shop-empty-state" id="shop-empty-state" hidden>
+                            <img
+                                src="images/illustrations/no-products.png"
+                                alt="Minimal clothing rack illustration"
+                            >
+                            <h2>No products found</h2>
+                            <p>Try changing or clearing your selected filters.</p>
+                            <button type="button" class="button button-primary" id="empty-clear-filters">
+                                Clear filters
+                            </button>
+                        </div>
+
+                        <div class="load-more-wrapper" id="load-more-wrapper" hidden>
+                            <p id="load-more-status">0 of 0 products</p>
+                            <button type="button" class="button button-secondary" id="load-more-button">
+                                Load more
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section recently-viewed-section" id="recently-viewed-section" hidden>
+            <div class="container">
+                <div class="section-heading-row">
+                    <div class="section-heading">
+                        <p class="section-eyebrow">Continue exploring</p>
+                        <h2 class="section-title">Recently viewed</h2>
+                    </div>
+                </div>
+                <div class="product-slider" id="recently-viewed-slider"></div>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="container newsletter-container">
+                <div class="newsletter-content">
+                    <p class="section-eyebrow">The Velvet Edit</p>
+                    <h2>Style inspiration, delivered beautifully.</h2>
+                    <p>Join our community for new arrivals, exclusive offers and curated fashion stories.</p>
+                </div>
+
+                <form class="newsletter-form" id="newsletter-form">
+                    <label for="newsletter-email" class="visually-hidden">Email address</label>
+                    <div class="newsletter-input-group">
+                        <input
+                            type="email"
+                            id="newsletter-email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                        >
+                        <button type="submit" class="button button-primary">Subscribe</button>
+                    </div>
+                    <label class="newsletter-consent">
+                        <input type="checkbox" name="consent" required>
+                        <span>I agree to receive Velvet Vogue news and promotional updates.</span>
+                    </label>
+                    <p class="newsletter-message" id="newsletter-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-main">
+
+                <!-- Brand -->
+                <div class="footer-brand">
+
+                    <a
+                        href="index.html"
+                        class="footer-logo"
+                        aria-label="Velvet Vogue home"
+                    >
+                        <img
+                            src="images/logo/logo-dark.png"
+                            alt="Velvet Vogue"
+                        >
+                    </a>
+
+                    <p>
+                        Contemporary fashion designed with confidence,
+                        refined simplicity and everyday elegance.
+                    </p>
+
+                    <div class="social-links">
+
+                        <a
+                            href="#"
+                            aria-label="Velvet Vogue on Instagram"
+                        >
+                            Instagram
+                        </a>
+
+                        <a
+                            href="#"
+                            aria-label="Velvet Vogue on Facebook"
+                        >
+                            Facebook
+                        </a>
+
+                        <a
+                            href="#"
+                            aria-label="Velvet Vogue on Pinterest"
+                        >
+                            Pinterest
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Shop -->
+                <div class="footer-column">
+
+                    <h2>Shop</h2>
+
+                    <ul>
+                        <li>
+                            <a href="shop.html?gender=Women">
+                                Women
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html?gender=Men">
+                                Men
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html?category=Accessories">
+                                Accessories
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html?filter=new-arrivals">
+                                New arrivals
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html?filter=sale">
+                                Sale
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Help -->
+                <div class="footer-column">
+
+                    <h2>Customer care</h2>
+
+                    <ul>
+                        <li>
+                            <a href="contact.html">
+                                Contact us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Delivery information
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Returns and exchanges
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Size guide
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Frequently asked questions
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Information -->
+                <div class="footer-column">
+
+                    <h2>Information</h2>
+
+                    <ul>
+                        <li>
+                            <a href="story.html">
+                                Our story
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Privacy policy
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Terms and conditions
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Cookie policy
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span id="current-year">2026</span>
+                    Velvet Vogue. All rights reserved.
+                </p>
+
+                <p>
+                    Designed for modern living.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         CART DRAWER
+    ====================================================== -->
+
+    <div
+        class="drawer-overlay"
+        id="drawer-overlay"
+        hidden
+    ></div>
+
+    <aside
+        class="side-drawer cart-drawer"
+        id="cart-drawer"
+        aria-labelledby="cart-drawer-title"
+        aria-hidden="true"
+    >
+
+        <div class="drawer-header">
+
+            <div>
+                <p class="drawer-eyebrow">Your selection</p>
+
+                <h2 id="cart-drawer-title">
+                    Shopping bag
+                </h2>
+            </div>
+
+            <button
+                type="button"
+                class="drawer-close-button"
+                id="cart-drawer-close"
+                aria-label="Close shopping cart"
+            >
+                &#10005;
+            </button>
+
+        </div>
+
+
+        <div
+            class="drawer-content"
+            id="cart-drawer-content"
+        >
+
+            <div class="drawer-empty-state">
+
+                <img
+                    src="images/illustrations/empty-cart.png"
+                    alt=""
+                >
+
+                <h3>Your bag is empty</h3>
+
+                <p>
+                    Discover something special and add it to your bag.
+                </p>
+
+                <a
+                    href="shop.html"
+                    class="button button-primary"
+                >
+                    Start shopping
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="drawer-footer"
+            id="cart-drawer-footer"
+            hidden
+        >
+
+            <div class="drawer-total">
+
+                <span>Subtotal</span>
+
+                <strong id="cart-subtotal">
+                    LKR 0
+                </strong>
+
+            </div>
+
+            <p>
+                Delivery and discounts are calculated at checkout.
+            </p>
+
+            <a
+                href="cart.html"
+                class="button button-primary drawer-view-cart-button"
+            >
+                View shopping bag
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         WISHLIST DRAWER
+    ====================================================== -->
+
+    <aside
+        class="side-drawer wishlist-drawer"
+        id="wishlist-drawer"
+        aria-labelledby="wishlist-drawer-title"
+        aria-hidden="true"
+    >
+
+        <div class="drawer-header">
+
+            <div>
+                <p class="drawer-eyebrow">Saved pieces</p>
+
+                <h2 id="wishlist-drawer-title">
+                    Wishlist
+                </h2>
+            </div>
+
+            <button
+                type="button"
+                class="drawer-close-button"
+                id="wishlist-drawer-close"
+                aria-label="Close wishlist"
+            >
+                &#10005;
+            </button>
+
+        </div>
+
+
+        <div
+            class="drawer-content"
+            id="wishlist-drawer-content"
+        >
+
+            <div class="drawer-empty-state">
+
+                <div class="empty-heart-icon" aria-hidden="true">
+                    &#9825;
+                </div>
+
+                <h3>Your wishlist is empty</h3>
+
+                <p>
+                    Save your favourite pieces and return to them anytime.
+                </p>
+
+                <a
+                    href="shop.html"
+                    class="button button-primary"
+                >
+                    Explore products
+                </a>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         QUICK VIEW MODAL
+    ====================================================== -->
+
+    <div
+        class="modal"
+        id="quick-view-modal"
+        aria-hidden="true"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="quick-view-title"
+        hidden
+    >
+
+        <div
+            class="modal-overlay"
+            data-close-modal
+        ></div>
+
+        <div class="quick-view-dialog">
+
+            <button
+                type="button"
+                class="modal-close-button"
+                id="quick-view-close"
+                aria-label="Close quick view"
+            >
+                &#10005;
+            </button>
+
+            <div
+                class="quick-view-content"
+                id="quick-view-content"
+            ></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         BACK TO TOP
+    ====================================================== -->
+
+    <button
+        type="button"
+        class="back-to-top-button"
+        id="back-to-top-button"
+        aria-label="Back to top"
+    >
+        &#8593;
+    </button>
+
+
+    <!-- =====================================================
+         JAVASCRIPT FILES
+    ====================================================== -->
+
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
+
+<script src="js/auth.js"></script><script src="js/page-transition.js"></script></body>
+</html>

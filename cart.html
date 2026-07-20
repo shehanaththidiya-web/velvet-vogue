@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review and manage your Velvet Vogue shopping bag.">
+    <title>Shopping Bag | Velvet Vogue</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="cart-page-body">
+    <div class="announcement-bar">
+        <div class="container announcement-container">
+            <div class="announcement-message"><p>Complimentary delivery on orders over <strong>LKR 15,000</strong></p></div>
+        </div>
+    </div>
+
+    <header class="site-header cart-site-header" id="site-header">
+        <div class="container header-container">
+            <button type="button" class="mobile-menu-button" id="mobile-menu-button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+            <a href="index.html" class="brand-logo" aria-label="Velvet Vogue home"><img src="images/logo/logo.png" alt="Velvet Vogue"></a>
+            <nav class="primary-navigation" id="primary-navigation" aria-label="Primary navigation">
+                <ul class="navigation-list">
+                    <li><a href="index.html" class="navigation-link">Home</a></li>
+                    <li><a href="shop.html" class="navigation-link">Shop</a></li>
+                    <li><a href="shop.html#collections" class="navigation-link">Collections</a></li>
+                    <li><a href="story.html" class="navigation-link">Our Story</a></li>
+                    <li><a href="cart.html" class="navigation-link active" aria-current="page">Cart</a></li>
+                    <li><a href="faq.html" class="navigation-link">FAQ</a></li>
+<li><a href="contact.html" class="navigation-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="shop.html" class="header-action-button" aria-label="Continue shopping"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4"></path><path d="M10 6L4 12L10 18"></path></svg></a>
+                <a href="login.html" class="header-action-button" aria-label="Account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21C4.8 16.8 7.4 14.5 12 14.5C16.6 14.5 19.2 16.8 20 21"></path></svg></a>
+                <a href="cart.html" class="header-action-button" aria-label="Shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4H5L7.2 15H18.5L21 7H6"></path><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle></svg><span class="action-count" id="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-page-main">
+        <section class="cart-page-hero">
+            <div class="container cart-hero-inner">
+                <div>
+                    <nav class="cart-breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Shopping bag</span></nav>
+                    <p class="section-eyebrow">Your selection</p>
+                    <h1>Your shopping bag</h1>
+                    <p>Review your selected pieces, adjust quantities and continue securely to checkout.</p>
+                </div>
+                <div class="cart-hero-count"><span id="cart-hero-count">0</span><small>items in your bag</small></div>
+            </div>
+        </section>
+
+        <section class="cart-workspace section">
+            <div class="container">
+                <div class="cart-toolbar" id="cart-toolbar">
+                    <label class="cart-select-all"><input type="checkbox" id="select-all-items"><span>Select all items</span></label>
+                    <p id="selected-items-label">0 items selected</p>
+                    <a href="shop.html" class="text-link">Continue shopping <span aria-hidden="true">→</span></a>
+                </div>
+
+                <div class="cart-layout" id="cart-layout">
+                    <section class="cart-items-panel" aria-labelledby="cart-items-title">
+                        <h2 class="visually-hidden" id="cart-items-title">Shopping bag items</h2>
+                        <div class="cart-items-list" id="cart-items-list" aria-live="polite"></div>
+                    </section>
+
+                    <aside class="cart-summary-card" aria-labelledby="cart-summary-title">
+                        <p class="section-eyebrow">Order total</p>
+                        <h2 id="cart-summary-title">Order summary</h2>
+                        <div class="cart-summary-selected"><span>Selected items</span><strong id="summary-selected-count">0</strong></div>
+                        <div class="cart-summary-row"><span>Subtotal</span><strong id="summary-subtotal">LKR 0</strong></div>
+                        <div class="cart-summary-row"><span>Delivery</span><strong id="summary-delivery">—</strong></div>
+                        <div class="cart-summary-row"><span>Discount</span><strong>LKR 0</strong></div>
+                        <div class="cart-summary-row cart-summary-total"><span>Total</span><strong id="summary-total">LKR 0</strong></div>
+                        <button type="button" class="button button-primary cart-checkout-button" id="proceed-checkout-button">Proceed to checkout <span aria-hidden="true">→</span></button>
+                        <p class="cart-summary-message" id="cart-summary-message" aria-live="polite"></p>
+                        <div class="cart-trust-list"><span>✓ Secure checkout</span><span>✓ Easy returns</span><span>✓ Islandwide delivery</span></div>
+                    </aside>
+                </div>
+
+                <div class="cart-empty-state" id="cart-empty-state" hidden>
+                    <div class="empty-cart-visual" aria-hidden="true"><span>♡</span><span>🛍</span></div>
+                    <p class="section-eyebrow">Your bag is waiting</p>
+                    <h2>Your shopping bag is empty</h2>
+                    <p>Explore the latest Velvet Vogue collection and find something special.</p>
+                    <a href="shop.html" class="button button-primary">Continue shopping</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-bottom"><p>&copy; <span id="current-year">2026</span> Velvet Vogue. All rights reserved.</p><p>Designed for modern living.</p></div>
+    </footer>
+
+    <div class="cart-confirm-modal" id="remove-confirm-modal" hidden>
+        <button class="cart-confirm-backdrop" type="button" data-cancel-remove aria-label="Cancel removal"></button>
+        <div class="cart-confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="remove-confirm-title">
+            <div class="cart-confirm-icon">×</div>
+            <h2 id="remove-confirm-title">Remove this item?</h2>
+            <p>The product will be removed from your shopping bag.</p>
+            <div class="cart-confirm-actions"><button type="button" class="button button-secondary" data-cancel-remove>Cancel</button><button type="button" class="button button-primary" id="confirm-remove-button">Remove item</button></div>
+        </div>
+    </div>
+
+    <div class="cart-toast" id="cart-toast" role="status" aria-live="polite"></div>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+<script src="js/auth.js"></script><script src="js/page-transition.js"></script></body>
+</html>

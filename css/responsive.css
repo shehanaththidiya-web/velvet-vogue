@@ -1,0 +1,511 @@
+/* ==========================================================
+   VELVET VOGUE — RESPONSIVE SUPPLEMENTS
+   Main responsive rules are also included in style.css.
+========================================================== */
+
+@media (max-width: 860px) {
+    .reviews-grid {
+        grid-auto-flow: column;
+        grid-auto-columns: minmax(280px, 86%);
+        grid-template-columns: none;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+    }
+
+    .reviews-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .review-card {
+        scroll-snap-align: center;
+    }
+}
+
+@media (max-width: 700px) {
+    .search-results-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-view-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-view-image-wrapper {
+        min-height: 360px;
+    }
+
+    .quick-view-details {
+        padding: 40px 24px;
+    }
+
+    .quick-view-actions,
+    .wishlist-item-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+@media (hover: none) {
+    .product-quick-view-button {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* ==========================================================
+   SHOP PAGE RESPONSIVE
+========================================================== */
+
+@media (max-width: 1100px) {
+    .shop-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .shop-intro-container {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .shop-intro-meta {
+        justify-items: start;
+    }
+
+    .filter-toggle-button {
+        display: inline-flex;
+    }
+
+    .shop-layout {
+        display: block;
+    }
+
+    .shop-filter-panel {
+        position: fixed;
+        z-index: 1200;
+        top: 0;
+        left: 0;
+        width: min(88vw, 380px);
+        height: 100%;
+        padding: 26px;
+        overflow-y: auto;
+        background: #ffffff;
+        transform: translateX(-105%);
+        transition: transform 0.3s ease;
+        box-shadow: 20px 0 50px rgba(7, 25, 35, 0.16);
+    }
+
+    .shop-filter-panel.active {
+        transform: translateX(0);
+    }
+
+    .filter-panel-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 28px;
+    }
+
+    .filter-panel-close {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background: #f1f4f3;
+    }
+}
+
+@media (max-width: 680px) {
+    .shop-intro-section {
+        padding: 58px 0 46px;
+    }
+
+    .shop-toolbar,
+    .shop-toolbar-left,
+    .shop-sort-control {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .shop-sort-control {
+        gap: 8px;
+    }
+
+    .shop-sort-control select {
+        width: 100%;
+    }
+
+    .shop-product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Cart and checkout refinements */
+@media (max-width: 1050px) {
+    .cart-layout { grid-template-columns:1fr; }
+    .cart-summary-card { position:static; }
+    .cart-item-card { grid-template-columns:26px 155px minmax(0,1fr) 130px; }
+}
+@media (max-width: 760px) {
+    .cart-page-hero { padding:50px 0 38px; }
+    .cart-hero-inner { align-items:flex-start; flex-direction:column; }
+    .cart-hero-count { min-width:0; width:100%; display:flex; align-items:center; justify-content:center; gap:10px; padding:16px; }
+    .cart-hero-count small { margin:0; }
+    .cart-toolbar { grid-template-columns:1fr auto; }
+    .cart-toolbar p { grid-column:1 / -1; grid-row:2; }
+    .cart-toolbar .text-link { grid-column:2; grid-row:1; }
+    .cart-item-card { grid-template-columns:24px 112px minmax(0,1fr); padding:16px; gap:13px; }
+    .cart-item-image-link { min-height:145px; }
+    .cart-item-description, .cart-item-meta { display:none; }
+    .cart-item-info h3 { font-size:17px; }
+    .cart-item-price-column { display:none; }
+    .cart-item-mobile-price { display:block; margin-top:8px; color:var(--vv-teal); font-weight:800; }
+    .cart-item-actions { grid-column:2 / -1; gap:10px; }
+    .cart-action-link { width:100%; text-align:left; }
+    .checkout-brand-logo { position:static; transform:none; }
+    .checkout-back-link span:last-child, .checkout-header-status span:last-child { display:none; }
+    .checkout-progress { gap:6px; overflow:hidden; }
+    .checkout-progress i { width:20px; }
+    .checkout-progress span { padding:6px; font-size:11px; }
+}
+@media (max-width: 480px) {
+    .cart-item-card { grid-template-columns:22px 92px minmax(0,1fr); }
+    .cart-item-image-link { min-height:125px; }
+    .cart-item-actions { grid-column:1 / -1; }
+    .cart-summary-card { padding:24px 20px; }
+    .cart-confirm-actions { grid-template-columns:1fr; }
+    .cart-toast { left:16px; right:16px; bottom:16px; text-align:center; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; }
+}
+
+@media (max-width:900px){.contact-hero-grid,.contact-layout,.faq-page-layout{grid-template-columns:1fr}.contact-hero-grid{padding:78px 0}.faq-categories{position:static;display:flex;overflow-x:auto}.faq-categories button{white-space:nowrap}.compact-faq{grid-template-columns:1fr}.checkout-pro-help{display:none}}
+@media (max-width:650px){.contact-form-grid{grid-template-columns:1fr}.contact-form-full{grid-column:auto}.contact-form-card{padding:25px}.faq-contact-cta .container{align-items:flex-start;flex-direction:column}.faq-question{padding:19px}.contact-hero h1,.faq-hero h1{font-size:2.65rem}.faq-hero-inner{padding:72px 0 65px}}
+
+
+@media (max-width: 700px){
+  .faq-page-body .site-footer .footer-bottom{padding:22px 20px;}
+}
+
+@media(max-width:980px){.auth-shell{grid-template-columns:1fr}.auth-visual{padding:48px}.auth-demo-note{margin-top:35px}.account-shell{grid-template-columns:1fr}.account-sidebar{border-right:0;border-bottom:1px solid #d9e1de}.account-sidebar nav{grid-template-columns:repeat(3,1fr)}.account-metrics,.admin-metrics{grid-template-columns:repeat(2,1fr)}.admin-shell{grid-template-columns:1fr}.admin-sidebar{position:fixed;z-index:80;left:0;transform:translateX(-100%);width:270px;transition:.3s}.admin-menu-open .admin-sidebar{transform:none}.admin-topbar>button{display:block}.admin-dashboard-grid{grid-template-columns:1fr}.dashboard-product-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.auth-main{padding:30px 14px}.auth-visual,.auth-card{padding:32px 24px}.auth-visual h1{font-size:44px}.auth-name-grid,.auth-row,.form-grid{grid-template-columns:1fr}.account-content{padding:34px 16px}.account-sidebar nav{display:flex;overflow-x:auto}.account-sidebar nav button{white-space:nowrap}.account-metrics,.admin-metrics,.account-product-grid,.address-grid,.dashboard-product-grid{grid-template-columns:1fr}.account-order{grid-template-columns:1fr;gap:9px}.account-product{grid-template-columns:95px 1fr}.account-product img{width:95px;height:120px}.admin-view{padding:18px}.admin-topbar{padding:0 18px}.admin-topbar .button{display:none}.admin-message-list article,.admin-faq-list article{display:grid}.success-card{padding:38px 22px}.success-actions,.error-shell>div{flex-direction:column}.success-actions .button,.error-shell .button{width:100%}}
+
+/* Shop hero image responsive enhancement */
+@media (max-width: 900px) {
+    .shop-intro-section {
+        min-height: 440px;
+        padding: 78px 0 64px;
+        background-position: 62% center;
+    }
+
+    .shop-intro-section .shop-intro-container {
+        align-items: flex-start;
+    }
+
+    .shop-intro-section .shop-intro-meta {
+        justify-items: start;
+        padding: 18px 20px;
+    }
+}
+
+@media (max-width: 640px) {
+    .shop-intro-section {
+        min-height: 500px;
+        padding: 70px 0 52px;
+        background-position: 68% center;
+        background-image:
+            linear-gradient(180deg, rgba(4, 24, 34, 0.90) 0%, rgba(4, 24, 34, 0.72) 55%, rgba(4, 24, 34, 0.84) 100%),
+            url("../images/hero/shop-hero.jpg");
+    }
+
+    .shop-intro-section .shop-intro-container {
+        gap: 28px;
+    }
+
+    .shop-intro-section .shop-page-title {
+        font-size: clamp(42px, 13vw, 60px);
+    }
+
+    .shop-intro-section .shop-page-description {
+        margin-top: 16px;
+        font-size: 16px;
+        line-height: 1.65;
+    }
+
+    .shop-intro-section .shop-intro-meta {
+        width: 100%;
+        justify-items: start;
+        border-radius: 16px;
+    }
+}
+
+/* Mobile header wishlist visibility fix */
+@media (max-width: 860px) {
+    .header-actions .wishlist-toggle-button {
+        display: grid;
+    }
+}
+
+/* ==========================================================
+   CUSTOMER & ADMIN DASHBOARD — MOBILE LAYOUT FIX
+   Scoped to dashboard pages only; desktop and site features
+   remain unchanged.
+========================================================== */
+@media (max-width: 680px) {
+    .dashboard-body,
+    .admin-body {
+        overflow-x: hidden;
+    }
+
+    /* Customer account header */
+    .account-topbar {
+        height: auto;
+        min-height: 68px;
+        padding: 10px 14px;
+        gap: 12px;
+    }
+
+    .account-topbar .dashboard-brand {
+        min-width: 0;
+        gap: 9px;
+    }
+
+    .account-topbar .dashboard-brand > span {
+        flex: 0 0 40px;
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+    }
+
+    .account-topbar .dashboard-brand > strong {
+        max-width: 105px;
+        font-size: 16px;
+        line-height: 1.15;
+    }
+
+    .account-topbar > div {
+        flex: 0 0 auto;
+        gap: 8px;
+    }
+
+    .account-topbar .text-link {
+        font-size: 0;
+        white-space: nowrap;
+    }
+
+    .account-topbar .text-link::after {
+        content: "Shop";
+        font-size: 13px;
+    }
+
+    .account-topbar .dashboard-icon-button {
+        min-height: 40px;
+        padding: 8px 13px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    /* Customer profile and navigation */
+    .account-shell {
+        min-width: 0;
+        min-height: calc(100vh - 68px);
+    }
+
+    .account-sidebar {
+        min-width: 0;
+        padding: 24px 16px 14px;
+        overflow: hidden;
+    }
+
+    .account-user {
+        gap: 12px;
+        padding-bottom: 22px;
+    }
+
+    .account-user > div:last-child {
+        min-width: 0;
+    }
+
+    .account-user strong,
+    .account-user span {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .account-avatar {
+        flex: 0 0 54px;
+    }
+
+    .account-sidebar nav {
+        width: 100%;
+        margin-top: 18px;
+        padding: 0 0 8px;
+        gap: 6px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        overscroll-behavior-inline: contain;
+        scroll-snap-type: x proximity;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .account-sidebar nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .account-sidebar nav button {
+        flex: 0 0 auto;
+        min-height: 42px;
+        padding: 10px 14px;
+        font-size: 14px;
+        scroll-snap-align: start;
+    }
+
+    /* Customer content/cards/forms */
+    .account-content {
+        min-width: 0;
+        padding: 30px 16px 42px;
+    }
+
+    .account-heading {
+        margin-bottom: 24px;
+    }
+
+    .account-heading h1 {
+        font-size: clamp(34px, 10vw, 48px);
+        line-height: 1.04;
+        overflow-wrap: anywhere;
+    }
+
+    .account-heading > p:last-child {
+        font-size: 16px;
+        line-height: 1.55;
+    }
+
+    .account-section,
+    .dashboard-panel {
+        min-width: 0;
+        margin-top: 18px;
+        padding: 20px 16px;
+        border-radius: 20px;
+    }
+
+    .account-section h2,
+    .dashboard-panel h2 {
+        font-size: clamp(25px, 8vw, 34px);
+        line-height: 1.1;
+        overflow-wrap: anywhere;
+    }
+
+    .account-section-heading,
+    .panel-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .dashboard-form input,
+    .dashboard-form select,
+    .dashboard-form textarea {
+        min-width: 0;
+    }
+
+    /* Admin header/content */
+    .admin-sidebar {
+        width: min(84vw, 280px);
+        max-width: 280px;
+        overflow-y: auto;
+    }
+
+    .admin-main,
+    .admin-view,
+    .admin-view > * {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .admin-topbar {
+        height: auto;
+        min-height: 70px;
+        padding: 10px 14px;
+        gap: 10px;
+    }
+
+    .admin-topbar > button {
+        flex: 0 0 auto;
+        min-height: 40px;
+        padding: 8px 12px;
+        border: 1px solid #ced8d4;
+        border-radius: 10px;
+        background: #fff;
+    }
+
+    .admin-topbar > div {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .admin-topbar small,
+    .admin-topbar strong {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .admin-topbar strong {
+        font-size: 16px;
+    }
+
+    .admin-view {
+        padding: 18px 14px 36px;
+    }
+
+    .admin-metrics article,
+    .dashboard-product-grid article,
+    .admin-message-list article,
+    .admin-faq-list article,
+    .admin-inline-form {
+        min-width: 0;
+    }
+
+    .dashboard-table-wrap {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .dashboard-table {
+        min-width: 680px;
+    }
+
+    .admin-message-actions,
+    .admin-form-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 390px) {
+    .account-topbar {
+        padding-inline: 10px;
+    }
+
+    .account-topbar .dashboard-brand > strong {
+        max-width: 82px;
+        font-size: 14px;
+    }
+
+    .account-topbar .text-link {
+        display: none;
+    }
+
+    .account-content,
+    .admin-view {
+        padding-inline: 12px;
+    }
+}
